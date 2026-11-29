@@ -17,8 +17,8 @@
       "destination": "/upi-refer.html"
     },
     {
-      "source": "/Refer/Tracker/:slug",
-      "destination": "/upi-refer.html"
+      "source": "/Tracker/Refer/:slug",
+      "destination": "/upi-tracker.html"
     },
     {
       "source": "/Tracker/User/:slug",
