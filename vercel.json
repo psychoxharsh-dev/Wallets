@@ -1,10 +1,33 @@
 {
   "rewrites": [
-    { "source": "/offer/", "destination": "/offer.html" },
-    { "source": "/offer", "destination": "/offer.html" },
-    { "source": "/Offer/:slug", "destination": "/offer.html" },
-    { "source": "/Refer/:slug", "destination": "/upi-refer.html" },
-    { "source": "/Tracker/User/:slug", "destination": "/upi-tracker.html" },
-    { "source": "/Form/:id", "destination": "/upi-form.html" }
+    {
+      "source": "/offer/",
+      "destination": "/offer.html"
+    },
+    {
+      "source": "/offer",
+      "destination": "/offer.html"
+    },
+    {
+      "source": "/Offer/:slug",
+      "destination": "/offer.html"
+    },
+    {
+      "source": "/Refer/:slug",
+      "destination": "/upi-refer.html"
+    },
+    {
+      "source": "/Refer/Tracker/:slug",
+      "destination": "/upi-refer.html"
+    },
+    {
+      "source": "/Tracker/User/:slug",
+      "destination": "/upi-tracker.html"
+    },
+    {
+      "source": "/Form/:id",
+      "destination": "/upi-form.html"
+    }
   ]
 }
+
