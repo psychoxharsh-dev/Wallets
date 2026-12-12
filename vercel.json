@@ -27,6 +27,10 @@
     {
       "source": "/Form/:id",
       "destination": "/upi-form.html"
+    },
+    {
+      "source": "/c/:id",
+      "destination": "/api/c?id=:id"
     }
   ]
 }
